@@ -1,0 +1,15 @@
+# Alquiler en General San Martín (Argentina) vs Murcia (España): Murcia (España) es 2,4 veces más caro en dólares (diciembre de 2026)
+
+Comparación del precio mediano de alquiler de vivienda entre General San Martín (Argentina) (US$ 401, n = 608) y Murcia (España) (US$ 969, n = 396) en diciembre de 2026. Murcia (España) es 2,4 veces más cara que General San Martín (Argentina) en dólares. Por m²: US$ 8,2 frente a US$ 11,0. Datos en CSV y JSON (CC BY 4.0).
+
+## Datos abiertos, explicados
+
+- Por m²: US$ 8,2 en General San Martín (Argentina) y US$ 11,0 en Murcia (España).
+- General San Martín (Argentina): mediana $ 650.000 (US$ 401).
+- Murcia (España): mediana 895 € (US$ 969).
+
+**Muestra:** 1.004 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-alquiler-general-san-martin-ar-vs-murcia-es](https://www.aptologia.com/estudios/comparar-alquiler-general-san-martin-ar-vs-murcia-es)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
